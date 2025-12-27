@@ -1,0 +1,5 @@
+City,Temperature,Condition,Humidity,Date,High,Low,Sunrise Time,Sunset,Moonrise Time,Moon Phase
+Louisville,53.1,Overcast,86,,,,,,,
+,53.8,Overcast ,92,2025-12-27,59.0,49.8,07:59 AM,05:30 PM,12:21 PM,First Quarter
+,60.4,Overcast ,90,2025-12-28,65.1,52.5,07:59 AM,05:31 PM,12:47 PM,Waxing Gibbous
+,42.3,Heavy rain,80,2025-12-29,54.7,26.6,07:59 AM,05:32 PM,01:16 PM,Waxing Gibbous
